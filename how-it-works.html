@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How IDLE works: gap, quest, loot</title>
+  <meta name="description" content="How IDLE finds free gaps in your calendar, turns them into quests, pays out XP and Sparks, and keeps Mo in your Dynamic Island.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFCF7">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IDLE">
+  <meta property="og:title" content="How IDLE works: gap, quest, loot">
+  <meta property="og:description" content="How IDLE finds free gaps in your calendar, turns them into quests, pays out XP and Sparks, and keeps Mo in your Dynamic Island.">
+  <link rel="icon" href="assets/mo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Nunito_900Black.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/idle.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top__bar">
+      <a class="brand" href="index.html"><svg width="40" height="29" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><ellipse cx="66" cy="69" rx="9" ry="12" fill="#1E4E8C"/><ellipse cx="94" cy="69" rx="9" ry="12" fill="#1E4E8C"/><circle cx="69" cy="64" r="3.5" fill="#FFFFFF"/><circle cx="97" cy="64" r="3.5" fill="#FFFFFF"/><path d="M69 84 Q80 102 91 84 Z" fill="#1E4E8C"/></svg><span>IDLE</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="how-it-works.html" aria-current="page">How it works</a>
+        <a href="mo.html">Meet Mo</a>
+        <a href="features.html">Features</a>
+        <a href="judges.html">For judges</a>
+        <a href="faq.html">Help</a>
+      </nav>
+      <a class="btn btn--small" href="https://apps.apple.com/us/app/idle-free-time-study-planner/id6843521363">Download<span class="hide-sm">&nbsp;on the App Store</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>How IDLE works</h1>
+      <p class="lead">Your calendar already knows when you're free. Mo notices first, turns that time into a quest, and rewards you with XP and Sparks for doing it.</p>
+      <p class="shots-note">Screenshots on this page use sample data, shown on the iPhone simulator.</p>
+    </div>
+
+    <section class="band" aria-labelledby="gap-title">
+      <div class="wrap">
+        <div class="feature" id="gap">
+          <div class="feature__text">
+            <span class="step-no" aria-hidden="true">1</span>
+            <h2 id="gap-title">The gap</h2>
+            <p>Mo looks at your calendar on your phone and finds the free time between events. A gap counts when:</p>
+            <ul class="ticks">
+              <li>It's 15 minutes or more.</li>
+              <li>It's outside school hours and inside the hours you're awake.</li>
+              <li>All-day events, like birthdays, don't block anything.</li>
+            </ul>
+            <p>Don't keep your classes in a calendar? Mo treats weekdays from 7:30 to 2:20 as school, as one busy block, and skips it.</p>
+            <p>Different schedule? Set your own school hours once in the You tab and Mo uses them instead.</p>
+          </div>
+          <div class="feature__art"><div class="phone"><picture><source type="image/webp" srcset="assets/shots/today-480.webp 480w, assets/shots/today-800.webp 800w" sizes="(min-width: 1024px) 264px, 248px"><img src="assets/shots/today.png" width="590" height="1279" alt="IDLE's Today screen with two free gaps: 25 minutes at 3:15, between robotics club and soccer practice, and 45 minutes at 5:10, after soccer practice." loading="lazy" decoding="async"></picture></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--flush" aria-labelledby="quest-title">
+      <div class="wrap">
+        <div class="feature feature--flip" id="quest">
+          <div class="feature__text">
+            <span class="step-no" aria-hidden="true">2</span>
+            <h2 id="quest-title">The quest</h2>
+            <p>When a gap opens, Mo offers one quest that fits it. Quests come from four life areas: Health, School, Relationships and Learning. When a test is coming up, Mo can offer a study quest that hits it.</p>
+            <p>Tap Start and the timer runs, even if you leave the app. Not into it? Reroll for a different quest, or tell Mo you're not free right now. Skipping costs nothing.</p>
+          </div>
+          <div class="feature__art"><div class="phone"><picture><source type="image/webp" srcset="assets/shots/questFound-480.webp 480w, assets/shots/questFound-800.webp 800w" sizes="(min-width: 1024px) 264px, 248px"><img src="assets/shots/questFound.png" width="590" height="1279" alt="A side quest from 3:15 to 3:40: review the 3 Spanish flashcard decks you missed yesterday. Buttons: Start quest, Reroll quest, Not free right now." loading="lazy" decoding="async"></picture></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="loot-title">
+      <div class="wrap">
+        <div class="feature" id="loot">
+          <div class="feature__text">
+            <span class="step-no" aria-hidden="true">3</span>
+            <h2 id="loot-title">The loot</h2>
+            <ul class="ticks">
+              <li>1 XP for every quest minute. XP levels you up.</li>
+              <li>10 Sparks per quest. Clear 3 in a day and the daily chest adds 30 more.</li>
+              <li>Study quests hit the matching boss on your calendar for the XP they earn.</li>
+              <li>One quest a day keeps your streak alive.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 2.5 5 13.5h6l-1.5 8 9-11.5h-6.2z" fill="currentColor"/></svg>+25 XP</span>
+              <span class="chip chip--gold"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.3 6.2 6.2 2.3-6.2 2.3L12 19.5l-2.3-6.2L3.5 11l6.2-2.3z" fill="#E8B84A"/></svg>+10 Sparks</span>
+            </div>
+          </div>
+          <div class="feature__art"><div class="phone"><picture><source type="image/webp" srcset="assets/shots/questClear-480.webp 480w, assets/shots/questClear-800.webp 800w" sizes="(min-width: 1024px) 264px, 248px"><img src="assets/shots/questClear.png" width="590" height="1279" alt="Quest clear: 25 minutes reclaimed, plus 25 XP, plus 10 Sparks, 25 HP off the Spanish quiz boss. Button: Collect and back to today." loading="lazy" decoding="async"></picture></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tint" id="island" aria-labelledby="island-title">
+      <div class="wrap split">
+        <div class="head">
+          <h2 id="island-title">Mo rides along in your Dynamic Island</h2>
+          <p>IDLE runs a Live Activity, so Mo stays at the top of your screen in every app. Tap him to jump into IDLE. Hold him to open his quick list, where you can check off to-dos or start the quest without opening the app.</p>
+          <p>Mo moves into the island when you open IDLE for the day. While IDLE is closed, gap alerts and the end of a quest timer come as notifications.</p>
+          <p>How often Mo pings you is set in the You tab. Normal, the default, pings when a gap starts and when a quest timer ends. Quiet pings only for the timer. Chatty adds an 8:30 PM streak nudge.</p>
+          <p>On iPhones without a Dynamic Island, the same Live Activity shows on your Lock Screen.</p>
+        </div>
+        <ul class="states"><li class="state"><div class="pill" role="img" aria-label="Island: Mo asleep, z z"><svg width="36" height="26" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><path d="M58 72 Q66 78 74 72 M86 72 Q94 78 102 72" fill="none" stroke="#1E4E8C" stroke-width="6" stroke-linecap="round"/><ellipse cx="80" cy="90" rx="5" ry="6" fill="#1E4E8C"/></svg><span class="pill__trail"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true" focusable="false"><path d="M2 10 h8 l-8 9 h8 M17 3 h7 l-7 8 h7" fill="none" stroke="#E6F0FB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/></svg></span></div><div><h3>Napping</h3><p>With All day on (You screen), Mo dozes in the island between gaps and stays out of your way in class. It's off by default, so Mo shows up only for a gap, a quest or a clear.</p></div></li><li class="state"><div class="pill" role="img" aria-label="Island: Mo awake, 25 minutes free"><svg width="36" height="26" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><ellipse cx="66" cy="69" rx="9" ry="12" fill="#1E4E8C"/><ellipse cx="94" cy="69" rx="9" ry="12" fill="#1E4E8C"/><circle cx="69" cy="64" r="3.5" fill="#FFFFFF"/><circle cx="97" cy="64" r="3.5" fill="#FFFFFF"/><path d="M69 84 Q80 102 91 84 Z" fill="#1E4E8C"/></svg><span class="pill__trail pill__trail--blue">25m</span></div><div><h3>Gap alert</h3><p>A gap opens. Mo pops awake and shows how much time you have.</p></div></li><li class="state"><div class="pill" role="img" aria-label="Island: Mo in his headband, 14 minutes 32 seconds left"><svg width="36" height="26" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><path d="M24 58 Q80 34 136 58" fill="none" stroke="#3B7DD8" stroke-width="14" stroke-linecap="round"/><path d="M57 64 L72 67 M103 64 L88 67" fill="none" stroke="#1E4E8C" stroke-width="5" stroke-linecap="round"/><ellipse cx="66" cy="76" rx="7" ry="8" fill="#1E4E8C"/><ellipse cx="94" cy="76" rx="7" ry="8" fill="#1E4E8C"/><path d="M74 92 L86 92" stroke="#1E4E8C" stroke-width="5" stroke-linecap="round"/></svg><span class="pill__trail"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#2A3445" stroke-width="2.5"/><circle cx="7" cy="7" r="5.5" fill="none" stroke="#3B7DD8" stroke-width="2.5" stroke-dasharray="20 34.6" transform="rotate(-90 7 7)"/></svg>14:32</span></div><div><h3>Quest timer</h3><p>Mo puts on his focus headband while the countdown runs, even if you leave the app.</p></div></li><li class="state"><div class="pill" role="img" aria-label="Island: Mo cheering, plus 25 XP"><svg width="36" height="26" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><path d="M57 74 Q66 60 75 74 M85 74 Q94 60 103 74" fill="none" stroke="#1E4E8C" stroke-width="6" stroke-linecap="round"/><path d="M68 84 Q80 104 92 84 Z" fill="#1E4E8C"/></svg><span class="pill__trail pill__trail--gold"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 2.5 5 13.5h6l-1.5 8 9-11.5h-6.2z" fill="currentColor"/></svg>+25</span></div><div><h3>Quest clear</h3><p>Mo cheers and flashes your XP. Tap to open IDLE and collect the loot.</p></div></li><li class="state"><div class="pill" role="img" aria-label="Island: Mo nervous, 6 day streak"><svg width="36" height="26" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><path d="M56 62 L72 56 M104 62 L88 56" fill="none" stroke="#1E4E8C" stroke-width="5" stroke-linecap="round"/><ellipse cx="66" cy="72" rx="7" ry="9" fill="#1E4E8C"/><ellipse cx="94" cy="72" rx="7" ry="9" fill="#1E4E8C"/><path d="M70 92 Q75 87 80 92 Q85 97 90 92" fill="none" stroke="#1E4E8C" stroke-width="5" stroke-linecap="round"/><path d="M128 40 q8 12 0 17 q-8 -5 0 -17z" fill="#3B7DD8"/></svg><span class="pill__trail pill__trail--gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8B84A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="#E8B84A"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>6!</span></div><div><h3>Streak nudge</h3><p>No quest yet tonight? Mo gets nervous about your streak. This ping only comes if you set Mo to Chatty.</p></div></li></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section class="beta" id="get-idle" aria-labelledby="beta-title">
+        <svg width="110" height="81" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><ellipse cx="80" cy="127" rx="40" ry="4.5" fill="#1E4E8C" opacity="0.10"/><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><ellipse cx="80" cy="98" rx="44" ry="10" fill="#E6F0FB"/><path d="M59 72 Q66 77 73 72 M87 72 Q94 77 101 72" fill="none" stroke="#1E4E8C" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="80" cy="89" rx="3.5" ry="4" fill="#1E4E8C"/><path d="M128 18 h10 l-10 11 h10 M146 3 h7 l-7 8 h7" fill="none" stroke="#3B7DD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h2 id="beta-title">Get IDLE</h2>
+        <p>Free for iPhone. <a href="https://apps.apple.com/us/app/idle-free-time-study-planner/id6843521363">Download IDLE on the App Store</a>.</p>
+      </section>
+      <div class="foot__row">
+        <nav aria-label="Footer">
+          <ul class="foot__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html" aria-current="page">How it works</a></li>
+          <li><a href="mo.html">Meet Mo</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="judges.html">For judges</a></li>
+          <li><a href="faq.html">Help</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="support.html">Support</a></li>
+          </ul>
+        </nav>
+        <p class="foot__made">&copy; 2026 Jaiden George and Shubh Jain. Made in Maryland</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

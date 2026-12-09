@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For judges: IDLE, Congressional App Challenge 2026</title>
+  <meta name="description" content="IDLE for Congressional App Challenge judges: the demo video, how it's built (Swift, SwiftUI, on-device only), who did what, the privacy stance and the source.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFCF7">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IDLE">
+  <meta property="og:title" content="For judges: IDLE, Congressional App Challenge 2026">
+  <meta property="og:description" content="IDLE for Congressional App Challenge judges: the demo video, how it's built (Swift, SwiftUI, on-device only), who did what, the privacy stance and the source.">
+  <link rel="icon" href="assets/mo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Nunito_900Black.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/idle.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top__bar">
+      <a class="brand" href="index.html"><svg width="40" height="29" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><ellipse cx="66" cy="69" rx="9" ry="12" fill="#1E4E8C"/><ellipse cx="94" cy="69" rx="9" ry="12" fill="#1E4E8C"/><circle cx="69" cy="64" r="3.5" fill="#FFFFFF"/><circle cx="97" cy="64" r="3.5" fill="#FFFFFF"/><path d="M69 84 Q80 102 91 84 Z" fill="#1E4E8C"/></svg><span>IDLE</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="how-it-works.html">How it works</a>
+        <a href="mo.html">Meet Mo</a>
+        <a href="features.html">Features</a>
+        <a href="judges.html" aria-current="page">For judges</a>
+        <a href="faq.html">Help</a>
+      </nav>
+      <a class="btn btn--small" href="https://apps.apple.com/us/app/idle-free-time-study-planner/id6843521363">Download<span class="hide-sm">&nbsp;on the App Store</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>For judges</h1>
+      <p class="lead">IDLE is an iPhone app that turns the free gaps in a student's day into quests. It will be Jaiden's entry for the 2026 Congressional App Challenge.</p>
+      <ul class="jump">
+        <li><a href="#demo">The demo</a></li>
+        <li><a href="#built">How it's built</a></li>
+        <li><a href="#credit">Who did what</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#source">Source</a></li>
+      </ul>
+    </div>
+
+    <section class="band" id="demo" aria-labelledby="demo-title">
+      <div class="wrap demo">
+        <div class="phone">
+          <video controls muted playsinline preload="none" poster="assets/demo-poster.webp" width="1178" height="2556" aria-describedby="demo-about">
+            <source src="assets/demo.mp4" type="video/mp4">
+            <track kind="captions" src="assets/demo.vtt" srclang="en" label="English (describes the screen)">
+            <a href="assets/demo.mp4">Download the demo video (MP4, 10 MB)</a>
+          </video>
+        </div>
+        <div>
+          <h2 id="demo-title">The demo</h2>
+          <p id="demo-about" style="margin-top:14px">57 seconds of the app running on the iPhone simulator with sample data. There's no sound; the captions describe each part.</p>
+          <ol class="timeline">
+            <li><time datetime="PT0S">0:00</time><span>First run: Mo asleep in the Dynamic Island</span></li>
+            <li><time datetime="PT3S">0:03</time><span>Today: the free gaps between events become quests</span></li>
+            <li><time datetime="PT7S">0:07</time><span>Mo's quick list of to-dos</span></li>
+            <li><time datetime="PT11S">0:11</time><span>A quest that fits a 25 minute gap</span></li>
+            <li><time datetime="PT15S">0:15</time><span>The quest timer (sped up), hitting the quiz boss</span></li>
+            <li><time datetime="PT40S">0:40</time><span>Quest clear: XP, Sparks and boss damage</span></li>
+            <li><time datetime="PT48S">0:48</time><span>A packed day and a Streak Umbrella</span></li>
+            <li><time datetime="PT51S">0:51</time><span>Connecting calendars</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tint" id="built" aria-labelledby="built-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="built-title">How it's built</h2>
+          <p>A native iPhone app written in Swift with SwiftUI, for iOS 26. Everything runs on the phone: no servers, no accounts, no analytics, no third-party code.</p>
+        </div>
+        <ul class="stack">
+          <li class="card"><h3>Screens drawn first</h3><p>The first screens started as drawings on Jaiden&#39;s design canvas; newer ones were drafted by Claude and approved by him. Each SwiftUI screen was screenshotted and compared with its drawing, aiming at a 1 point match.</p></li>
+          <li class="card"><h3>Game rules in their own package</h3><p>XP, Sparks, streaks, bosses and the gap finder live in a Swift package with unit tests, separate from the screens.</p></li>
+          <li class="card"><h3>Apple frameworks only</h3><p>EventKit reads the calendar. ActivityKit puts Mo in the Dynamic Island. WidgetKit draws that Live Activity and App Intents power its buttons. Foundation Models runs chat on the device. Home and Lock Screen widgets are planned.</p></li>
+          <li class="card"><h3>No backend</h3><p>No server, no database, no sign-in. Data stays on the phone.</p></li>
+        </ul>
+        <div class="panel planned">
+          <span class="soon">Planned</span>
+          <h3 style="margin-top:14px">Planned, not in the 1.0 build</h3>
+          <ul>
+            <li>Home Screen and Lock Screen widgets.</li>
+            <li>Apple Health: workouts, steps and sleep, read but never written.</li>
+            <li>Apple Reminders: a two-way sync with one list named Mo.</li>
+            <li>Quick-reply chat on iPhones without Apple Intelligence.</li>
+            <li>Squads with friends.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="credit" aria-labelledby="credit-title">
+      <div class="wrap">
+        <div class="credit">
+          <h2 id="credit-title">Who did what</h2>
+          <p class="credit__quote">Jaiden designed the screens and the game rules on his canvas, made every product decision, directed the build and tested it; Claude Code generated the Swift code from his designs under his review.</p>
+          <p class="credit__note">The newer boards were drafted by Claude and approved by Jaiden.</p>
+        </div>
+        <p class="more" style="max-width:42rem">The App Challenge allows AI tools when they're fully disclosed. This is the disclosure.</p>
+      </div>
+    </section>
+
+    <section class="band band--flush" aria-label="Privacy and source">
+      <div class="wrap">
+        <div class="grid grid--2">
+          <section class="card" id="privacy" aria-labelledby="privacy-title">
+            <h2 id="privacy-title">Privacy</h2>
+            <p>IDLE reads the calendar on the phone and never sends your calendar or progress anywhere. There are no accounts, no servers, no analytics and no ads. Chat runs on Apple's on-device model. iOS itself syncs any email or school account and subscribed calendars the user has added.</p>
+            <p><a href="privacy.html">Read the full privacy policy</a></p>
+          </section>
+          <section class="card" id="source" aria-labelledby="source-title">
+            <h2 id="source-title">Source</h2>
+            <p>The code isn't public yet; the link goes here when Jaiden publishes it. A zip of the submitted build is tagged v1.0-appchallenge and available to any judge who asks.</p>
+            <p>Contact: <a href="mailto:idlequests.help@gmail.com">idlequests.help@gmail.com</a></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section class="beta" id="get-idle" aria-labelledby="beta-title">
+        <svg width="110" height="81" viewBox="-10 0 180 132" aria-hidden="true" focusable="false"><ellipse cx="80" cy="127" rx="40" ry="4.5" fill="#1E4E8C" opacity="0.10"/><g fill="#1E4E8C"><circle cx="80" cy="74" r="47"/><circle cx="42" cy="84" r="31"/><circle cx="118" cy="84" r="31"/><circle cx="60" cy="44" r="29"/><circle cx="100" cy="46" r="25"/></g><g fill="#FFFFFF"><circle cx="80" cy="74" r="44"/><circle cx="42" cy="84" r="28"/><circle cx="118" cy="84" r="28"/><circle cx="60" cy="44" r="26"/><circle cx="100" cy="46" r="22"/></g><ellipse cx="80" cy="98" rx="44" ry="10" fill="#E6F0FB"/><path d="M59 72 Q66 77 73 72 M87 72 Q94 77 101 72" fill="none" stroke="#1E4E8C" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="80" cy="89" rx="3.5" ry="4" fill="#1E4E8C"/><path d="M128 18 h10 l-10 11 h10 M146 3 h7 l-7 8 h7" fill="none" stroke="#3B7DD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h2 id="beta-title">Get IDLE</h2>
+        <p>Free for iPhone. <a href="https://apps.apple.com/us/app/idle-free-time-study-planner/id6843521363">Download IDLE on the App Store</a>.</p>
+      </section>
+      <div class="foot__row">
+        <nav aria-label="Footer">
+          <ul class="foot__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="mo.html">Meet Mo</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="judges.html" aria-current="page">For judges</a></li>
+          <li><a href="faq.html">Help</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="support.html">Support</a></li>
+          </ul>
+        </nav>
+        <p class="foot__made">&copy; 2026 Jaiden George and Shubh Jain. Made in Maryland</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
